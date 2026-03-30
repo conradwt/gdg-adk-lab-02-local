@@ -1,0 +1,4 @@
+google-adk[extensions]
+langchain-community==0.3.20
+python-dotenv
+wikipedia==1.4.0
