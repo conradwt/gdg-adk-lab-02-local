@@ -1,4 +1,4 @@
-# GDG ADK LAB 02
+# GDG ADK LAB 02 Local
 
 ## Setup and Requirements
 
